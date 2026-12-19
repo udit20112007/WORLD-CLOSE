@@ -1,0 +1,15 @@
+{
+  "last_attempt": "2026-12-19T06:56:22Z",
+  "new_days": 0,
+  "errors": [],
+  "notes": [
+    "2026-12-18 already saved."
+  ],
+  "last_success": "2026-12-19T01:38:59Z",
+  "last_trading_day": "2026-12-18",
+  "days_stored": 274,
+  "gaps_checked": [
+    "2026-11-16",
+    "2026-11-26"
+  ]
+}

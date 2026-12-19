@@ -1,0 +1,14 @@
+{
+  "last_attempt": "2026-12-19T06:54:39Z",
+  "new_days": 0,
+  "errors": [
+    "2026-12-18: Download failed after 3 tries: https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true&exchange=AMEX (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60))"
+  ],
+  "notes": [],
+  "last_success": "2026-12-17T02:37:12Z",
+  "last_trading_day": "2026-12-16",
+  "days_stored": 274,
+  "gaps_checked": [
+    "2026-11-27"
+  ]
+}
