@@ -1,0 +1,12 @@
+{
+  "last_attempt": "2026-12-26T17:11:36Z",
+  "new_days": 0,
+  "errors": [],
+  "notes": [
+    "The source reports prices for 2026-12-24.",
+    "2026-12-24 already saved."
+  ],
+  "last_success": "2026-12-24T22:21:25Z",
+  "last_trading_day": "2026-12-24",
+  "days_stored": 275
+}
